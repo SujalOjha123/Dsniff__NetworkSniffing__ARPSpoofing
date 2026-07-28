@@ -104,11 +104,14 @@ This highlights why plaintext protocols should not be used on modern networks.
 
 ### ARP Spoofing
 
-`docs/screenshots/ARP_SPOOFING.png`
+<img width="2361" height="768" alt="Arp Spoofing" src="https://github.com/user-attachments/assets/75a19284-cebf-4500-bca5-8afb37a2695f" />
+
+<img width="2497" height="930" alt="ARP_SPOOFING" src="https://github.com/user-attachments/assets/45c37693-e321-4850-8f92-53bcc693da9e" />
 
 ### Password Sniffing
 
-`docs/screenshots/Password Sniffing.png`
+<img width="3324" height="1226" alt="Password Sniffing" src="https://github.com/user-attachments/assets/a07a9464-b6dc-4ba5-8818-ad01bc7cc559" />
+
 
 ---
 
